@@ -1,0 +1,46 @@
+
+
+.statics a{
+     
+    text-decoration: none;
+    animation:backwards;
+}
+.mid{
+    text-align: center;
+    
+}
+:root {
+  
+  --bg-color: #f0f0f0;
+  --text-color: #111;
+  --btn-bg: #111;
+  --btn-text: #f0f0f0;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: Arial, sans-serif;
+  transition: all 0.3s ease;
+  padding: 20px;
+}
+
+button#toggleTheme {
+  padding: 10px 20px;
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
+  font-size: 16px;
+  transition: all 0.3s ease;
+  margin-bottom: 20px;
+}
+
+
+body.dark-mode {
+  --bg-color: #111;
+  --text-color: #f0f0f0;
+  --btn-bg: #f0f0f0;
+  --btn-text: #111;
+}

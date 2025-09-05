@@ -1,0 +1,25 @@
+#strengthBar {
+    height: 8px;
+    background: #e9ecef;
+    border-radius: 4px;
+    margin-top: 5px;
+}
+
+#strength {
+    height: 8px;
+    width: 0;
+    background: red;
+    border-radius: 4px;
+}
+
+img.preview {
+    width: 120px;
+    margin: 5px;
+    border: 1px solid #ddd;
+    padding: 3px;
+    border-radius: 6px;
+}
+#multiPreview{
+    overflow: auto;
+    
+}
